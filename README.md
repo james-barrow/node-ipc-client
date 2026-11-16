@@ -1,6 +1,12 @@
+
+**Archived.** I wrote this while developing
+ [Remote Tools](https://remote-tools.co.uk/), to let a Go program and an
+ Electron front end talk to each other. I ended up going with localhost and
+ a self-signed TLS certificate instead, so this is no longer maintained.
+
+
 # node-ipc-client
  Nodejs Inter-process communication client for Window, Mac and Linux that is designed to work with the golang server.
-
 
 ### Overview 
 
