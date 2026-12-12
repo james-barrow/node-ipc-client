@@ -313,7 +313,7 @@ function handshake(d) {
                 return true
             }
             break;
-        case 2: // recieved public key from server
+        case 2: // received public key from server
             if (keyExchange(d) == true) {
                 handshakeStatus = 4
                 return true
